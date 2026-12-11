@@ -1,6 +1,6 @@
 import os
 
-CONFESSION = "I confess I forgot your password, but I remember exactly how calm you sounded the first three times you typed it wrong."
+CONFESSION = "I confess I only pretend to forget your password; I actually remember every wrong attempt, and how polite you stayed."
 
 
 def main():
